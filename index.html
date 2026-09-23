@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jambari, S.Tr., M.Si. — Curriculum Vitae</title>
+  <meta name="description" content="Curriculum Vitae of Jambari, S.Tr., M.Si. — Geophysicist / Waveform Analyst, Observation Team Lead at Jayapura Geophysical Station, BMKG.">
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --ink: #1e293b;
+      --muted: #64748b;
+      --accent: #0f766e;
+      --accent-soft: rgba(15, 118, 110, 0.08);
+      --border: #e2e8f0;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    /* ── Header ─────────────────────────────────────── */
+    header.cv-header {
+      padding: 2.5rem 2.5rem 2rem;
+      background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+      color: #f1f5f9;
+    }
+
+    .name {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    .title {
+      margin-top: 0.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #5eead4;
+    }
+
+    .contact-line {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.25rem;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+
+    .contact-line a {
+      color: #99f6e4;
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(153, 246, 228, 0.5);
+    }
+
+    .contact-line a:hover { color: #ffffff; }
+
+    .btn-download {
+      display: inline-block;
+      margin-top: 1.25rem;
+      padding: 0.5rem 1.1rem;
+      background: #14b8a6;
+      color: #06251f;
+      font-size: 0.85rem;
+      font-weight: 700;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn-download:hover { background: #5eead4; transform: translateY(-1px); }
+
+    /* ── Body sections ──────────────────────────────── */
+    .cv-body { padding: 2rem 2.5rem 2.5rem; }
+
+    section { margin-bottom: 2rem; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--accent-soft);
+    }
+
+    .profile-text { color: #334155; }
+
+    /* ── Entries ────────────────────────────────────── */
+    .entry { margin-bottom: 1.1rem; }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .entry-title { font-size: 1rem; font-weight: 700; color: #0f172a; }
+
+    .entry-place { font-size: 0.9rem; font-weight: 600; color: #475569; margin-top: 0.1rem; }
+
+    .entry-when {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+      background: var(--accent-soft);
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .entry-detail { font-size: 0.82rem; color: #64748b; margin-top: 0.15rem; }
+
+    ul.items { list-style: none; margin-top: 0.45rem; }
+
+    ul.items li {
+      position: relative;
+      padding-left: 1.15rem;
+      margin-bottom: 0.3rem;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+
+    ul.items li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    ul.plain { list-style: none; }
+    ul.plain li {
+      position: relative;
+      padding-left: 1.15rem;
+      margin-bottom: 0.35rem;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+    ul.plain li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    a.inline-link {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--accent);
+    }
+    a.inline-link:hover { color: #0f172a; }
+
+    /* ── Footer ─────────────────────────────────────── */
+    footer.cv-footer {
+      padding: 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+      background: #f8fafc;
+      font-size: 0.78rem;
+      color: #94a3b8;
+      text-align: center;
+    }
+
+    footer.cv-footer a { color: #64748b; text-decoration: none; }
+    footer.cv-footer a:hover { color: var(--accent); }
+
+    /* ── Responsive ─────────────────────────────────── */
+    @media (max-width: 640px) {
+      header.cv-header, .cv-body, footer.cv-footer { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .name { font-size: 1.5rem; }
+      .entry-head { flex-direction: column; align-items: flex-start; gap: 0.25rem; }
+    }
+
+    /* ── Print ──────────────────────────────────────── */
+    @media print {
+      body { background: #fff; }
+      .page { max-width: 100%; padding: 0; }
+      .card { box-shadow: none; border: none; border-radius: 0; }
+      .btn-download { display: none; }
+      section { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+
+      <header class="cv-header">
+        <h1 class="name">Jambari, S.Tr., M.Si.</h1>
+        <p class="title">Geophysicist / Waveform Analyst — Observation Team Lead, Jayapura Geophysical Station, BMKG</p>
+        <div class="contact-line">
+          <span>📍 Jayapura, Papua, Indonesia</span>
+          <span>🎂 Born 6 February 1992</span>
+          <span>✉️ <a href="mailto:jambari@bmkg.go.id">jambari@bmkg.go.id</a></span>
+          <span>🐙 <a href="https://github.com/jambari" target="_blank" rel="noopener">github.com/jambari</a></span>
+        </div>
+        <a class="btn-download" href="Jambari_CV.pdf" download>Download PDF version</a>
+      </header>
+
+      <div class="cv-body">
+
+        <section>
+          <h2>Profile</h2>
+          <p class="profile-text">
+            Seismologist with 13+ years of operational experience as a waveform analyst at BMKG
+            (Indonesia's Agency for Meteorology, Climatology, and Geophysics), currently serving as
+            Observation Team Lead at the Jayapura Geophysical Station. Background spans applied
+            geophysics, tsunami numerical modelling, and self-taught software development, with a
+            track record of designing and deploying automated systems for earthquake data acquisition,
+            dissemination, and rapid-response products now used operationally across multiple regional
+            offices. Seeking to extend this applied experience into doctoral research at the intersection
+            of machine learning and physics-based ground-motion simulation.
+          </p>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">M.Si (Master) — Natural Resource and Environmental Management</div>
+                <div class="entry-place">Universitas Cenderawasih (UNCEN), Jayapura</div>
+              </div>
+              <span class="entry-when">2022</span>
+            </div>
+            <ul class="items">
+              <li>Thesis: <em>“Strategi Pengelolaan Pesisir untuk Mitigasi Bencana Tsunami di Kota Jayapura”</em> (Coastal Management Strategy for Tsunami Disaster Mitigation in Jayapura City) — tsunami numerical modelling using COMCOT.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">D4 (Applied Bachelor's) — Geophysics</div>
+                <div class="entry-place">Sekolah Tinggi Meteorologi Klimatologi dan Geofisika (STMKG)</div>
+              </div>
+              <span class="entry-when">2018</span>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">D3 — Geophysics</div>
+                <div class="entry-place">Sekolah Tinggi Meteorologi Klimatologi dan Geofisika (STMKG)</div>
+              </div>
+              <span class="entry-when">2014</span>
+            </div>
+            <ul class="items">
+              <li>Thesis: Comparison of Ground Motion Prediction Equations (GMPEs) in the Papua Region.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">D1 — Geophysics</div>
+                <div class="entry-place">Sekolah Tinggi Meteorologi Klimatologi dan Geofisika (STMKG)</div>
+              </div>
+              <span class="entry-when">2011</span>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">SMA Negeri 1 Kurik, Papua Selatan</div>
+              </div>
+              <span class="entry-when">2010</span>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">SMP Muhammadiyah Merauke, Papua Selatan</div>
+              </div>
+              <span class="entry-when">2006</span>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">SD Negeri 8 Merauke, Papua Selatan</div>
+              </div>
+              <span class="entry-when">2004</span>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Professional Experience</h2>
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">Observation Team Lead</div>
+                <div class="entry-place">Jayapura Geophysical Station, BMKG</div>
+              </div>
+              <span class="entry-when">2012 – Present</span>
+            </div>
+            <ul class="items">
+              <li>13+ years of experience as an earthquake waveform analyst (pengamat gempa bumi), responsible for real-time monitoring, phase picking, and QC of seismic data across the Papua region.</li>
+              <li>Lead the observation team (2026), overseeing data quality and operational readiness of the regional seismic network.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Technical Projects &amp; Research Experience</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">Automated Earthquake Data Acquisition &amp; Dissemination System ("Datin")</div>
+                <div class="entry-place"><a class="inline-link" href="https://github.com/jambari/new-datin" target="_blank" rel="noopener">github.com/jambari/new-datin</a></div>
+              </div>
+              <span class="entry-when">Since 2018</span>
+            </div>
+            <ul class="items">
+              <li>Designed and built an automated system for earthquake data acquisition and information dissemination, in operational use at the Jayapura Geophysical Station and adopted by four regional geophysical offices.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">ML-Based Autopicking for Waveform QC</div>
+              </div>
+              <span class="entry-when">Ongoing</span>
+            </div>
+            <ul class="items">
+              <li>Built an automated phase-picking (autopicking) tool using QuakeBench, applied to waveform data extracted from SeisComp, used as an independent second opinion for manual picking quality control.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">Automated ShakeMap Generation Pipeline</div>
+              </div>
+              <span class="entry-when">Ongoing</span>
+            </div>
+            <ul class="items">
+              <li>Developed an automated workflow for generating ShakeMap products from recorded ground-motion data.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">Automated Spectral Acceleration Plotting Tool</div>
+              </div>
+              <span class="entry-when">Ongoing</span>
+            </div>
+            <ul class="items">
+              <li>Built a tool to automatically process and plot spectral acceleration from strong-motion records.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <div>
+                <div class="entry-title">Multi-Catalogue Seismic Comparison Web Application</div>
+              </div>
+              <span class="entry-when">Ongoing</span>
+            </div>
+            <ul class="items">
+              <li>Developed an internal web application comparing earthquake catalogues across multiple SeisComp instances to support catalogue QC and analysis.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Publications</h2>
+          <ul class="plain">
+            <li>A.P. Budi, Jambari, D. Pamuji. <em>“Characteristics of the Strong Ground Motion from the Significant Earthquakes in Jayapura.”</em> (In review).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Training &amp; Professional Development</h2>
+          <ul class="plain">
+            <li>Global Seismological Observation, International Institute of Seismology and Earthquake Engineering (IISEE), Tsukuba, Japan (2025)</li>
+            <li>Technical Training on Earthquake Ground-Shaking Data Observation and Monitoring (2026)</li>
+            <li>Technical Training on Numerical Geophysical Model Processing for Earthquake Precursors (2025)</li>
+            <li>Geophysics Application Training (Ina TEWS Support) (2023)</li>
+            <li>Scientist Data Training for Geophysics (2023)</li>
+            <li>ToT Science Communication (2023)</li>
+            <li>Technical Training for Seismic Hazard Analysts (2022)</li>
+            <li>BMKG–USGS Advanced Earthquake and Tsunami Hazard Training Course (2020)</li>
+            <li>Online Geophysics Technical Training: Tsunami Evacuation Map (2019)</li>
+          </ul>
+        </section>
+
+      </div>
+
+      <footer class="cv-footer">
+        © 2026 Jambari — <a href="mailto:jambari@bmkg.go.id">jambari@bmkg.go.id</a> ·
+        <a href="https://github.com/jambari" target="_blank" rel="noopener">https://github.com/jambari</a>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    console.log('developer : jambari@bmkg.go.id, github: https://github.com/jambari');
+  </script>
+</body>
+</html>
