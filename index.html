@@ -208,8 +208,14 @@
     }
 
     /* ── Print ──────────────────────────────────────── */
+    @page { size: A4; margin: 12mm 0; }
     @media print {
+      html { font-size: 13px; }
       body { background: #fff; }
+      header.cv-header { padding: 0 1.75rem 1.25rem; }
+      .cv-body { padding: 1.25rem 1.75rem 0; }
+      section { margin-bottom: 1.25rem; }
+      footer.cv-footer { display: none; }
       .page { max-width: 100%; padding: 0; }
       .card { box-shadow: none; border: none; border-radius: 0; }
       .btn-download { display: none; }
@@ -411,7 +417,7 @@
         <section>
           <h2>Publications</h2>
           <ul class="plain">
-            <li>A.P. Budi, Jambari, D. Pamuji. <em>“Characteristics of the Strong Ground Motion from the Significant Earthquakes in Jayapura.”</em> (In review).</li>
+            <li>A.P. Budi, Jambari, D. Pamuji (2025). <em>“Karakteristik Getaran Tanah Kuat Dari Gempabumi Signifikan di Jayapura”</em> [Characteristics of the Strong Ground Motion from the Significant Earthquakes in Jayapura]. <em>Jurnal Meteorologi dan Geofisika</em>, 26(1), 73–79. DOI: <a href="https://doi.org/10.31172/jmg.v26i1.887" target="_blank" rel="noopener">10.31172/jmg.v26i1.887</a></li>
           </ul>
         </section>
 
